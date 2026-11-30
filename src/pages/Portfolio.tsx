@@ -8,6 +8,8 @@ type Project = {
   highlights: string[];
   stack: string[];
   note: string;
+  // Public repos get a link; private ones are only named.
+  repo: { name: string; url?: string };
 };
 
 const projects: Project[] = [
@@ -29,6 +31,7 @@ const projects: Project[] = [
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
       "Workouts, Progress and Coach; buttons show what they would do, and the Coach answers its suggested questions.",
+    repo: { name: "Naidze/intervals-icu-mcp" },
   },
   {
     slug: "fantasy-hoops",
@@ -49,6 +52,7 @@ const projects: Project[] = [
       "The demo is the original 2021 React client running in your browser. Its API answers from a made-up league: real " +
       "team names, invented players, users and box scores. Pick a lineup, open a player card, browse the leaderboards " +
       "and the tournaments; buttons that would save something explain what they would do.",
+    repo: { name: "Fantasy-Hoops/fantasy-hoops", url: "https://github.com/Fantasy-Hoops/fantasy-hoops" },
   },
 ];
 
@@ -94,6 +98,19 @@ function Portfolio() {
             </ul>
 
             <p className="project-note">{project.note}</p>
+
+            <p className="project-repo">
+              Source:{" "}
+              {project.repo.url ? (
+                <a href={project.repo.url} target="_blank" rel="noreferrer">
+                  github.com/{project.repo.name} ↗
+                </a>
+              ) : (
+                <>
+                  <code>{project.repo.name}</code> (private repository)
+                </>
+              )}
+            </p>
           </article>
         );
       })}

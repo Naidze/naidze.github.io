@@ -103,6 +103,32 @@ index 3b2a3e1..1edca5c 100644
                      isAdmin() && <MenuItem key="admin" onClick={handleMenuClose} component={Link} to={Routes.ADMIN}>Admin panel</MenuItem>
                  ]
                  : [
+diff --git a/fantasy_hoops/ClientApp/src/app/components/Notifications/NotificationCard.jsx b/fantasy_hoops/ClientApp/src/app/components/Notifications/NotificationCard.jsx
+index 406c3cd..409e5c3 100644
+--- a/fantasy_hoops/ClientApp/src/app/components/Notifications/NotificationCard.jsx
++++ b/fantasy_hoops/ClientApp/src/app/components/Notifications/NotificationCard.jsx
+@@ -71,7 +71,7 @@ export class NotificationCard extends Component {
+ 
+         const {isRead} = this.state;
+         return (
+-            <a href={link} role="button" tabIndex={-1} onClick={this.readNotification} onKeyDown={this.readNotification}
++            <a href={`${process.env.PUBLIC_URL}${link}`} role="button" tabIndex={-1} onClick={this.readNotification} onKeyDown={this.readNotification}
+                className={`card cursor-pointer mx-auto NotificationCard${!isRead ? '--unread' : ''}`}>
+                 <div className="card-body NotificationCard__Body">
+                     <div className={`ml-1 mr-1${circleImage ? ' notification-circle' : ''}`} style={bgStyle}>
+diff --git a/fantasy_hoops/ClientApp/src/app/components/Profile/Friends/RequestCard.jsx b/fantasy_hoops/ClientApp/src/app/components/Profile/Friends/RequestCard.jsx
+index 4490097..620f491 100644
+--- a/fantasy_hoops/ClientApp/src/app/components/Profile/Friends/RequestCard.jsx
++++ b/fantasy_hoops/ClientApp/src/app/components/Profile/Friends/RequestCard.jsx
+@@ -11,7 +11,7 @@ export const RequestCard = (props) => {
+   return (
+     <div className="card rounded mx-auto RequestCard">
+       <div className="RequestCard__Body">
+-        <a href={`${Routes.PROFILE}/${userName}`} className="card-body RequestCard__Info">
++        <a href={`${process.env.PUBLIC_URL}${Routes.PROFILE}/${userName}`} className="card-body RequestCard__Info">
+           <Img
+             className="RequestCard__Avatar Avatar--round"
+             alt={userName}
 diff --git a/fantasy_hoops/ClientApp/src/app/components/Tournaments/TournamentDetails/TournamentDetails.js b/fantasy_hoops/ClientApp/src/app/components/Tournaments/TournamentDetails/TournamentDetails.js
 index 79c70a7..6044dd7 100644
 --- a/fantasy_hoops/ClientApp/src/app/components/Tournaments/TournamentDetails/TournamentDetails.js
