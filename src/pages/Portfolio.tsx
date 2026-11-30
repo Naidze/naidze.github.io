@@ -31,7 +31,7 @@ const projects: Project[] = [
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
       "Workouts, Progress and Coach; buttons show what they would do, and the Coach answers its suggested questions.",
-    repo: { name: "Naidze/intervals-icu-mcp" },
+    repo: { name: "Naidze/intervals-icu-mcp", url: "https://github.com/Naidze/intervals-icu-mcp" },
   },
   {
     slug: "fantasy-hoops",
