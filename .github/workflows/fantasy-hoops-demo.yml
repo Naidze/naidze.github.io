@@ -10,6 +10,11 @@ on:
       - 'demos/fantasy-hoops/**'
       - '.github/workflows/fantasy-hoops-demo.yml'
   workflow_dispatch:
+    inputs:
+      preview:
+        description: 'Also push the built site to <branch>-preview, for screenshots before review (delete it after)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -51,6 +56,16 @@ jobs:
           name: site-dist
           path: dist
           retention-days: 7
+
+      - name: Push the built site to a preview branch
+        if: inputs.preview
+        run: |
+          cd dist
+          git init --quiet -b preview
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit --quiet -m "Preview of ${GITHUB_REF_NAME}"
+          git push --force "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" "preview:${GITHUB_REF_NAME}-preview"
 
       - name: Commit the demo
         run: |

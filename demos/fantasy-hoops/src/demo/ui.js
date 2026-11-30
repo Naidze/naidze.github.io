@@ -18,7 +18,8 @@ export function installDemoBar() {
         }
         const bar = document.createElement('div');
         bar.className = 'DemoBar';
-        bar.innerHTML = '<span><strong>Demo</strong> with made-up players, users and stats. Changes aren\'t saved.</span>'
+        bar.innerHTML = '<span><strong>Demo</strong> with made-up players, users and stats.'
+            + '<span class="DemoBar__long"> Changes aren\'t saved.</span></span>'
             + `<a href="${PORTFOLIO_URL}">← Portfolio</a>`;
         document.body.appendChild(bar);
         document.body.classList.add('has-DemoBar');
