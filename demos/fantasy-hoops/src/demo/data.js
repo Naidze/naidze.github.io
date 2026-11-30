@@ -308,7 +308,7 @@ PAST_DAYS.forEach((date) => {
                 .filter(p => p.teamID === team.teamID && !(p.injuryStatus === 'Out' && date >= p.injuredSince))
                 .map(p => [p, boxScore(p)]);
             const starters = lines.reduce((sum, [, s]) => sum + s.pts, 0);
-            teamScores[date][team.teamID] = Math.max(starters + intBetween(22, 44), 88);
+            teamScores[date][team.teamID] = Math.max(starters + intBetween(4, 16), intBetween(98, 124));
             lines.forEach(([p, s]) => {
                 stats[date][p.playerID] = {...s, statsID: statsId};
                 statsId += 1;

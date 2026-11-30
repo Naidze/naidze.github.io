@@ -155,10 +155,10 @@ index 5e5ee64..6919156 100644
              <Tabs
                  id="NewsFeed__tabs"
 diff --git a/fantasy_hoops/ClientApp/src/index.js b/fantasy_hoops/ClientApp/src/index.js
-index 0b2be36..73f98ed 100644
+index 0b2be36..30088f1 100644
 --- a/fantasy_hoops/ClientApp/src/index.js
 +++ b/fantasy_hoops/ClientApp/src/index.js
-@@ -1,18 +1,16 @@
+@@ -1,18 +1,21 @@
 +// Portfolio demo entry point: the demo modules load first, so the app starts signed in as a made-up user and
 +// its /api requests are answered in the browser. Sentry and the service worker are left out.
 +import './demo/globals';
@@ -174,8 +174,11 @@ index 0b2be36..73f98ed 100644
  
 -if (!process.env.NODE_ENV || process.env.NODE_ENV === 'production') {
 -    Sentry.init({dsn: 'https://5029893979d14e1ba1eabd3f946bb03b@sentry.io/1820868'});
--}
--
++// GitHub Pages serves each page from a folder, so URLs end in a slash; the app's routes don't.
++if (window.location.pathname.length > process.env.PUBLIC_URL.length + 1 && window.location.pathname.endsWith('/')) {
++    window.history.replaceState(null, '', window.location.pathname.replace(/\/+$/, '') + window.location.search);
+ }
+ 
 -const baseUrl = document.getElementsByTagName('base')[0].getAttribute('href');
 -const history = createBrowserHistory({ basename: baseUrl });
 +const history = createBrowserHistory({ basename: process.env.PUBLIC_URL });
