@@ -34,6 +34,13 @@ A GitHub Pages site built with React, TypeScript, and Vite.
 - `/portfolio/watts-next/` is a static demo of Watts Next, the cycling coach, generated from the intervals-icu-mcp repo
   with `npm run demo -- ../naidze.github.io/public/portfolio/watts-next /portfolio/watts-next`. Don't edit those
   files by hand; regenerate them.
+- `/portfolio/fantasy-hoops/` is the original 2021 React client of
+  [Fantasy Hoops](https://github.com/Fantasy-Hoops/fantasy-hoops), built with an in-browser API that answers from a
+  made-up league. The sources are in `demos/fantasy-hoops/` (`demo.patch` for the client, `src/demo/` for the data and
+  API, `static/` for generated avatars and team badges). The 2021 toolchain (Node 14, Create React App 3) needs
+  network access, so the build runs in GitHub Actions: pushing a change under `demos/fantasy-hoops/` to a branch, or
+  running the "Build the Fantasy Hoops demo" workflow by hand, rebuilds `public/portfolio/fantasy-hoops/` and commits
+  it to that branch. Don't edit the built files by hand.
 - GitHub Pages only serves files, so `npm run build` copies `index.html` to `portfolio/`, `about/` and `404.html`
   (`scripts/spa-fallback.mjs`) so those routes load directly.
 

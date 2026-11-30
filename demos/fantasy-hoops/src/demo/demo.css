@@ -1,0 +1,73 @@
+.DemoBar {
+    position: fixed;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: max-content;
+    max-width: calc(100vw - 24px);
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(33, 37, 41, 0.92);
+    color: #fff;
+    font: 13px/1.35 Lato, -apple-system, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+.DemoBar a {
+    flex: none;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.DemoBar a:hover {
+    color: #fff;
+    text-decoration: none;
+    filter: brightness(1.1);
+}
+
+body.has-DemoBar {
+    padding-bottom: 64px;
+}
+
+.DemoToast {
+    position: fixed;
+    left: 50%;
+    bottom: 64px;
+    transform: translate(-50%, 16px);
+    z-index: 2001;
+    max-width: min(440px, calc(100vw - 32px));
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: #2c3e50;
+    color: #fff;
+    font: 14px/1.4 Lato, -apple-system, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.DemoToast--visible {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+@media (max-width: 600px) {
+    .DemoBar {
+        font-size: 12px;
+        gap: 10px;
+        border-radius: 14px;
+    }
+
+    .DemoBar__long {
+        display: none;
+    }
+}
