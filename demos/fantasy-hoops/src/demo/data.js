@@ -128,13 +128,31 @@ const FIRST = ['Darnell', 'Rowan', 'Isaiah', 'Mateo', 'Quinton', 'Jalen', 'Tobia
     'Desmond', 'Andre', 'Lucian', 'Terrence', 'Malik', 'Caleb', 'Dorian', 'Nikola', 'Tariq', 'Emeka', 'Silas',
     'Rashad', 'Jonah', 'Felix', 'Cedric', 'Omari', 'Victor', 'Brandon', 'Xavier', 'Damon', 'Leon', 'Hugo',
     'Kendrick', 'Mason', 'Aleksander', 'Theo', 'Reggie', 'Bastian', 'Jamal', 'Corey'];
-const LAST = ['Ashby', 'Okoro-Vance', 'Bellweather', 'Castellano', 'Drummond-Hale', 'Ellery', 'Fairbanks',
-    'Galloway', 'Hollister', 'Ibekwe', 'Jansen', 'Kowalczyk', 'Lindqvist', 'Marchetti', 'Nakamura', 'Oduya',
-    'Pemberton', 'Quarles', 'Rourke', 'Sandoval', 'Thibodeaux', 'Underhill', 'Varga', 'Whitlock', 'Yarbrough',
-    'Zeller-Brandt', 'Abernathy', 'Blackwood', 'Corrigan', 'Delacroix', 'Eastwick', 'Fontaine', 'Grimaldi',
-    'Halvorsen', 'Iwu', 'Jessup', 'Kincaid', 'Lockhart', 'Mbeki', 'Northcott', 'Ostrowski', 'Prescott-Lane',
-    'Quintero', 'Radcliffe', 'Stanek', 'Tamura', 'Vukovic', 'Wexley', 'Yilmaz', 'Brightwater', 'Coldwell',
-    'Dunleavy-Ross', 'Everhart', 'Farrow', 'Gentry-Oakes', 'Hargrove', 'Ingram-Pike', 'Juarez', 'Kettering'];
+const LAST = [
+    'Ashby', 'Bellweather', 'Castellano', 'Ellery', 'Fairbanks', 'Hollister', 'Jansen', 'Kowalczyk', 'Lindqvist',
+    'Marchetti', 'Nakamura', 'Oduya', 'Pemberton', 'Quarles', 'Rourke', 'Sandoval', 'Underhill', 'Varga',
+    'Whitlock', 'Yarbrough', 'Abernathy', 'Blackwood', 'Corrigan', 'Delacroix', 'Eastwick', 'Fontaine', 'Grimaldi',
+    'Halvorsen', 'Jessup', 'Kincaid', 'Lockhart', 'Northcott', 'Ostrowski', 'Prescott-Lane', 'Quintero',
+    'Radcliffe', 'Stanek', 'Tamura', 'Vukovic', 'Wexley', 'Yilmaz', 'Brightwater', 'Coldwell', 'Everhart',
+    'Farrow', 'Hargrove', 'Juarez', 'Kettering', 'Achterberg', 'Adeyemi', 'Albright', 'Alvarado', 'Amsel',
+    'Andersson', 'Arkwright', 'Ballantyne', 'Barrowman', 'Beaumont', 'Bergstrom', 'Birchall', 'Bonneville',
+    'Brannigan', 'Brightman', 'Calloway', 'Carrow', 'Cavanaugh', 'Chadwick', 'Claremont', 'Copeland',
+    'Crane-Wallace', 'Cutler', 'Dalgleish', 'Darrow', 'Deverell', 'Doucette', 'Draycott', 'Dunmore', 'Edgerton',
+    'Ekwueme', 'Esposito', 'Falkner', 'Fenwick', 'Fitzwater', 'Fleming-Oyelaran', 'Forsythe', 'Fullerton',
+    'Garnier', 'Gladstone', 'Goodfellow', 'Granville', 'Gustafsson', 'Hadley', 'Halloran', 'Harcourt', 'Hawthorne',
+    'Heathcote', 'Hendry', 'Holbrook', 'Huxley', 'Ilunga', 'Ingleby', 'Jaramillo', 'Jovanovic', 'Kaminski',
+    'Keswick', 'Kilbride', 'Kingsley', 'Kovalenko', 'Lachance', 'Langford', 'Larkspur', 'Leclair', 'Lennox',
+    'Llewellyn', 'Lombardi', 'Lowell', 'Macaulay', 'Maddox', 'Mallory', 'Marston', 'Mayfield', 'Mercer-Hall',
+    'Montague', 'Morrow', 'Mwangi', 'Nesbitt', 'Norwood', 'Nwachukwu', 'Oakley', 'Ogilvie', 'Onyango', 'Orlov',
+    'Pacheco', 'Paxton', 'Pendergast', 'Petrakis', 'Pickering', 'Radford', 'Ramsdell', 'Ravenscroft', 'Redfern',
+    'Renwick', 'Rinaldi', 'Rockwell', 'Rothwell', 'Rutledge', 'Salazar', 'Saunderson', 'Selwyn', 'Sheffield',
+    'Sinclair-Moyo', 'Slater', 'Somerset', 'Stratton', 'Sutcliffe', 'Szabo', 'Talbot', 'Tennant', 'Thorne',
+    'Tillman', 'Townsend', 'Treadwell', 'Uzoma', 'Vance-Ortega', 'Vasquez-Hill', 'Vickers', 'Waverly', 'Wendell',
+    'Whitaker', 'Wilder', 'Winslow', 'Wolcott', 'Wrenfield', 'Yardley', 'Zamora', 'Zielinski', 'Ashworth',
+    'Beckford', 'Carmody', 'Dempsey-Rowe', 'Eldridge', 'Fairweather', 'Gorski', 'Hatfield', 'Iverslund',
+    'Jettison', 'Kerrigan', 'Lomax', 'Merriweather', 'Nakashima', 'Osterhout', 'Prendergast', 'Quayle', 'Rosales',
+    'Stamford', 'Thackeray', 'Underwood', 'Valdivia', 'Whitcombe', 'Yeboah'
+];
 
 const POSITIONS = ['PG', 'SG', 'SF', 'PF', 'C'];
 // Per position: rebounds, assists, steals, blocks and turnovers per point scored.
@@ -147,16 +165,10 @@ const ARCHETYPE = {
 };
 const fpOf = s => round1(s.pts + 1.2 * s.treb + 1.5 * s.ast + 3 * s.stl + 3 * s.blk - s.tov);
 
-const usedNames = new Set();
+// Every player gets a different surname, so lineups never show two of the same.
+const surnames = shuffle(LAST);
 function inventName() {
-    for (;;) {
-        const first = pick(FIRST);
-        const last = pick(LAST);
-        if (!usedNames.has(`${first} ${last}`)) {
-            usedNames.add(`${first} ${last}`);
-            return {first, last};
-        }
-    }
+    return {first: pick(FIRST), last: surnames.pop()};
 }
 
 export const players = [];
@@ -419,7 +431,7 @@ function chooseLineup(candidates, skill) {
             const pool = byPos[pos];
             const sorted = pool.slice().sort((x, y) => y.fppg - x.fppg);
             // Better players get picked more often by more skilled users.
-            const idx = Math.min(sorted.length - 1, Math.floor(Math.pow(rand(), 1 + skill * 2.5) * sorted.length));
+            const idx = Math.min(sorted.length - 1, Math.floor(Math.pow(rand(), 1 + skill * 1.4) * sorted.length));
             return sorted[idx];
         });
         const price = lineup.reduce((sum, p) => sum + p.price, 0);

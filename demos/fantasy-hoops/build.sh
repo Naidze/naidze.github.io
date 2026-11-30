@@ -36,7 +36,10 @@ mkdir -p "$OUT"
 cp -r build/. "$OUT"
 # Leftovers of the original site that the demo doesn't use (PWA files, SEO files, old CDN fallbacks).
 rm -rf "$OUT/sw.js" "$OUT/manifest.json" "$OUT/offline.html" "$OUT/sitemap.xml" "$OUT/robots.txt" "$OUT/js" \
-  "$OUT/asset-manifest.json" "$OUT/precache-manifest."*.js "$OUT/service-worker.js"
+  "$OUT/asset-manifest.json" "$OUT/precache-manifest."*.js "$OUT/service-worker.js" "$OUT/images"
+find "$OUT/icons" -type f ! -name 'favicon-16x16.png' ! -name 'favicon-32x32.png' -delete
+# Font Awesome ships every font format; current browsers only load the woff2 files.
+find "$OUT/static/media" -type f \( -name 'fa-*.eot' -o -name 'fa-*.ttf' -o -name 'fa-*.svg' -o -name 'fa-*.woff' \) -delete
 cp -r "$HERE/static/." "$OUT"
 
 # GitHub Pages serves files, not routes: give every page of the demo its own index.html so links and
