@@ -1,0 +1,65 @@
+name: Build the Fantasy Hoops demo
+
+# Rebuilds public/portfolio/fantasy-hoops from demos/fantasy-hoops and commits the result to the same branch,
+# so the PR carries the built demo. Runs on branches (not main) when the demo sources change, or by hand.
+on:
+  push:
+    branches-ignore:
+      - main
+    paths:
+      - 'demos/fantasy-hoops/**'
+      - '.github/workflows/fantasy-hoops-demo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fantasy-hoops-demo-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 14 for the 2021 client (Create React App 3, node-sass 4)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '14'
+
+      - name: Build the demo
+        run: |
+          npm install --global yarn@1.22.22
+          demos/fantasy-hoops/build.sh
+
+      - name: Node 20 for the site
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Build the site (check only)
+        run: npm ci && npm run build
+
+      - name: Upload the built site for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-dist
+          path: dist
+          retention-days: 7
+
+      - name: Commit the demo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/portfolio/fantasy-hoops
+          if git diff --cached --quiet; then
+            echo "Demo unchanged."
+          else
+            git commit -m "Build the Fantasy Hoops demo"
+            git push
+          fi
