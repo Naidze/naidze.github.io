@@ -31,8 +31,8 @@ A GitHub Pages site built with React, TypeScript, and Vite.
 ## Portfolio
 
 - `/portfolio` is `src/pages/Portfolio.tsx`.
-- `/portfolio/train-coach/` is a static demo of the training coach, generated from the intervals-icu-mcp repo
-  with `npm run demo -- ../naidze.github.io/public/portfolio/train-coach /portfolio/train-coach`. Don't edit those
+- `/portfolio/watts-next/` is a static demo of Watts Next, the cycling coach, generated from the intervals-icu-mcp repo
+  with `npm run demo -- ../naidze.github.io/public/portfolio/watts-next /portfolio/watts-next`. Don't edit those
   files by hand; regenerate them.
 - GitHub Pages only serves files, so `npm run build` copies `index.html` to `portfolio/`, `about/` and `404.html`
   (`scripts/spa-fallback.mjs`) so those routes load directly.
