@@ -38,6 +38,9 @@ function Navigation() {
         <Link to="/" className="nav-link">
           Home
         </Link>
+        <Link to="/portfolio" className="nav-link">
+          Portfolio
+        </Link>
         <Link to="/about" className="nav-link">
           About
         </Link>
@@ -91,6 +94,9 @@ function Navigation() {
         <div className="sidenav-content">
           <Link to="/" className="sidenav-link" onClick={closeMenu}>
             Home
+          </Link>
+          <Link to="/portfolio" className="sidenav-link" onClick={closeMenu}>
+            Portfolio
           </Link>
           <Link to="/about" className="sidenav-link" onClick={closeMenu}>
             About

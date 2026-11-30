@@ -28,6 +28,15 @@ A GitHub Pages site built with React, TypeScript, and Vite.
 - Customize the layout in `src/components/Layout.tsx`
 - Modify styles in `src/index.less` and `src/components/Layout.less`
 
+## Portfolio
+
+- `/portfolio` is `src/pages/Portfolio.tsx`.
+- `/portfolio/train-coach/` is a static demo of the training coach, generated from the intervals-icu-mcp repo
+  with `npm run demo -- ../naidze.github.io/public/portfolio/train-coach /portfolio/train-coach`. Don't edit those
+  files by hand; regenerate them.
+- GitHub Pages only serves files, so `npm run build` copies `index.html` to `portfolio/`, `about/` and `404.html`
+  (`scripts/spa-fallback.mjs`) so those routes load directly.
+
 ## Deployment
 
 This site is automatically deployed to GitHub Pages when you push to the `main` branch using GitHub Actions.
