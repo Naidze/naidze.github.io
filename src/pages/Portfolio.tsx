@@ -1,6 +1,6 @@
 import "./Portfolio.less";
 
-const DEMO = "/portfolio/train-coach/";
+const DEMO = "/portfolio/watts-next/";
 
 const highlights = [
   "Builds a periodised plan (base, build, peak, taper) toward a goal event or FTP target, around the rider's own strength-training days.",
@@ -20,7 +20,7 @@ function Portfolio() {
       <article className="project">
         <header className="project-head">
           <div>
-            <h2 className="project-title">Train: a personal AI cycling coach</h2>
+            <h2 className="project-title">Watts Next: a personal AI cycling coach</h2>
             <p className="project-lede">
               An adaptive training plan that lives on top of Intervals.icu. It plans the weeks, checks how recovered you are
               each morning and changes the day's ride to match.
@@ -31,14 +31,14 @@ function Portfolio() {
           </a>
         </header>
 
-        <a className="project-preview" href={DEMO} aria-label="Open the Train demo">
+        <a className="project-preview" href={DEMO} aria-label="Open the Watts Next demo">
           <span className="preview-bar">
             <span className="code-dot"></span>
             <span className="code-dot"></span>
             <span className="code-dot"></span>
-            <span className="preview-url">naidzinavicius.dev/portfolio/train-coach</span>
+            <span className="preview-url">naidzinavicius.dev/portfolio/watts-next</span>
           </span>
-          <iframe src={DEMO} title="Train demo preview" loading="lazy" tabIndex={-1}></iframe>
+          <iframe src={DEMO} title="Watts Next demo preview" loading="lazy" tabIndex={-1}></iframe>
         </a>
 
         <ul className="project-points">
