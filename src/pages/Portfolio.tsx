@@ -38,11 +38,11 @@ const projects: Project[] = [
     title: "Fantasy Hoops: a daily NBA fantasy game",
     lede:
       "A browser game where you pick five real NBA players under a budget every day and score points from their " +
-      "real box scores. I built it with Benas Nekrošius and four other university teammates as a semester project; " +
+      "real box scores. I built it with Benas Nekrošius and three other university teammates as a semester project; " +
       "Benas and I then carried it on to a public release, and I finished it as my bachelor project.",
     previewUrl: "naidzinavicius.dev/portfolio/fantasy-hoops",
     highlights: [
-      "Semester project with Benas and four other teammates at university (six of us, agile): the lineup page, leaderboards, player stats tables and charts, friends, and daily jobs that scored the games.",
+      "Semester project with Benas and three other teammates at university (five of us, agile): the lineup page, leaderboards, player stats tables and charts, friends, and daily jobs that scored the games.",
       "Public release about a year later, built with Benas: a redesign, an installable PWA, and performance and SEO work. Shared with friends, it had up to 12 people playing every day.",
       "My bachelor project: tournaments (head-to-head matchups or one-for-all eliminations), achievements, faster nightly jobs and test coverage.",
       "A price formula based on fantasy points per game, so the five best players never fit the 300K budget together.",
