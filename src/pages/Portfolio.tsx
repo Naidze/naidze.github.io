@@ -37,15 +37,16 @@ const projects: Project[] = [
     slug: "fantasy-hoops",
     title: "Fantasy Hoops: a daily NBA fantasy game",
     lede:
-      "A daily fantasy basketball web game: pick five NBA players under a salary cap before tip-off, score " +
-      "points from their real box scores and climb the leaderboards.",
+      "A browser game where you pick five real NBA players under a budget every day and score points from their " +
+      "real box scores. I built it with Benas Nekrošius and three other university teammates as a semester project; " +
+      "Benas and I then carried it on to a public release, and I finished it as my bachelor project.",
     previewUrl: "naidzinavicius.dev/portfolio/fantasy-hoops",
     highlights: [
-      "A lineup builder with a 300K budget, nightly player prices from fantasy points per game, injury badges and a countdown to tip-off.",
-      "Nightly jobs pulled schedules, box scores, rosters, injuries and news from public NBA data feeds, then scored every lineup.",
-      "Daily, weekly, monthly and season leaderboards, best possible lineups, most selected players, and player cards with game logs and charts.",
-      "Tournaments with friends (head-to-head matchups or one-for-all eliminations), friend requests, achievements and web push notifications.",
-      "An installable PWA with Google sign-in, a blog with moderation and an admin panel for jobs and roles.",
+      "Semester project with Benas and three other teammates at university (five of us, agile): the lineup page, leaderboards, player stats tables and charts, friends, and daily jobs that scored the games.",
+      "Public release about a year later, built with Benas: a redesign, an installable PWA, and performance and SEO work. Shared with friends, it had up to 12 people playing every day.",
+      "My bachelor project: tournaments (head-to-head matchups or one-for-all eliminations), achievements, faster nightly jobs and test coverage.",
+      "A price formula based on fantasy points per game, so the five best players never fit the 300K budget together.",
+      "Paused, not abandoned, after we both joined KAYAK.",
     ],
     stack: ["React", "Redux", "Material UI", "ASP.NET Core", "Entity Framework", "SQL Server", "Hangfire", "Docker"],
     note:
