@@ -48,6 +48,11 @@ ul.legend{list-style:none;padding:0;margin:12px 0 4px;display:flex;flex-wrap:wra
 ul.legend li{display:flex;align-items:center;gap:6px}i.sw{width:11px;height:11px;border-radius:3px;display:inline-block}
 i.sw.z1{background:var(--z1)}i.sw.z2{background:var(--z2)}i.sw.z3{background:var(--z3)}i.sw.z4{background:var(--z4)}i.sw.z5{background:var(--z5)}i.sw.z6{background:var(--z6)}
 ul.steps{list-style:none;padding:0;margin:12px 0 0}
+.acct{display:flex;align-items:center;gap:12px}.acct .grow{flex:1;min-width:0}
+ul.riders{list-style:none;padding:0;margin:0}ul.riders li{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid var(--line)}ul.riders li:first-child{border-top:0;padding-top:0}ul.riders .grow{flex:1;min-width:0}
+.quota-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.quota-head b{font-size:20px;font-variant-numeric:tabular-nums}.quota-head b span{font-size:14px;font-weight:500;color:var(--muted)}.quota-head em{font-style:normal;font-weight:650;font-variant-numeric:tabular-nums;color:var(--muted)}
+.quota-bar{height:10px;border-radius:999px;background:var(--soft);overflow:hidden;margin-top:10px}.quota-bar i{display:block;height:100%;border-radius:999px;background:var(--accent);min-width:2px}.quota.high .quota-bar i{background:var(--z4)}.quota.full .quota-bar i{background:var(--err)}.quota.full .quota-head em{color:var(--err)}
+ul.quota-models{list-style:none;padding:10px 0 0;margin:10px 0 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}ul.quota-models li{display:flex;justify-content:space-between;gap:12px;padding:2px 0}ul.quota-models span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}ul.quota-models em{font-style:normal;font-variant-numeric:tabular-nums}
 ul.steps li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
 ul.steps li:first-child{border-top:0}
 ul.steps i.bar{flex:none;width:4px;align-self:stretch;border-radius:4px}
@@ -59,6 +64,7 @@ ul.steps li.rep>.repn span{font-size:13px;color:var(--muted)}ul.steps li.rep>ul.
 ul.steps li.rep li.rep{background:var(--card)}
 label{display:block;font-weight:600;margin:0 0 6px}
 input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+[hidden]{display:none!important}
 button,.btn{display:inline-block;padding:10px 16px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:650;cursor:pointer;text-decoration:none}
 button.ghost,.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}.row>.grow{flex:1;min-width:160px}
@@ -74,7 +80,7 @@ nav .ico{display:none}@media (max-width:620px){nav .lbl{display:none}nav .ico{di
 .goalhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.goalhead>div:first-child{flex:1 1 220px;min-width:0}.goalhead .sub{margin-bottom:14px}
 .goalhead .acts{flex:0 1 auto;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;padding-top:2px}
 @media (max-width:640px){.goalhead.stack{flex-direction:column;gap:0}.goalhead.stack>div:first-child{flex:none}.goalhead.stack .sub{margin-bottom:12px}.goalhead.stack .acts{justify-content:flex-start;padding:0;margin-bottom:20px}}
-.card.aiplan{margin-bottom:14px}
+.card.aiplan{margin-bottom:14px}.card+.card.lift{margin-top:12px}
 .btn.small,button.small{padding:7px 12px;font-size:14px;white-space:nowrap}
 .phases{position:relative;display:flex;gap:3px;height:28px;margin:0 0 8px}
 .ph{background:color-mix(in srgb,var(--ph) 22%,var(--card));border-radius:6px;display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden}
@@ -91,7 +97,7 @@ h2 .muted{color:var(--muted);font-weight:500;font-size:14px}
 .week .day em{font-style:normal;font-size:12px;color:var(--muted);margin-bottom:4px}.week .day .rest{color:var(--muted);font-weight:500}
 .week .day svg.graph.compact{height:28px;margin-top:auto}
 .week .day.today{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}.week .day.past{opacity:.55}
-@media (max-width:640px){.week{grid-template-columns:1fr}.week .day{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:2px 10px}.week .day svg.graph.compact{grid-column:2/4;height:24px}.week .day em{margin:0}}
+@media (max-width:640px){.week{grid-template-columns:1fr}.week .day{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:2px 10px}.week .day svg.graph.compact{grid-column:2/4;height:24px}.week .day em{margin:0}.week .day small.xtra{grid-column:2/4}}
 .syncrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px;padding-top:14px;border-top:1px solid var(--line)}
 i.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--ph);flex:none}
 ul.phlegend{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px;font-size:13px;color:var(--muted)}ul.phlegend li{display:flex;gap:8px;align-items:baseline}ul.phlegend b{color:var(--ink)}
@@ -106,7 +112,7 @@ details.tssinfo{margin:8px 0 4px;font-size:13px;color:var(--muted)}details.tssin
 ul.sess li .d,ul.sess li span{color:var(--muted);font-size:13px}ul.sess li a{font-weight:600;text-decoration:none}ul.sess li.past{opacity:.55}ul.sess li.today a{color:var(--accent)}
 @media (max-width:640px){ul.sess li{grid-template-columns:32px 76px 1fr auto;gap:4px 10px}ul.sess li .r{display:none}}
 form#goal .card{margin-bottom:12px}h2.first{margin-top:0}
-.opts{display:grid;gap:8px}label.opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.opts{display:grid;gap:8px}.opts.two{grid-template-columns:1fr 1fr}table.hrz{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}table.hrz td{padding:6px 4px;border-top:1px solid var(--line);vertical-align:middle}table.hrz input{width:64px;display:inline-block;padding:6px 8px}table.hrz td:last-child{white-space:nowrap}table.hrz td.zlo{white-space:nowrap;color:var(--muted)}table.hrz td:nth-child(2){white-space:nowrap}label.opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
 label.opt input{width:auto;margin-top:4px}label.opt b{display:block;font-weight:600}label.opt small{color:var(--muted);font-size:13px}
 label.opt:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--card))}
 .evf{margin-top:14px}.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
@@ -173,6 +179,7 @@ button.send{flex:none;width:38px;height:38px;margin-bottom:1px;padding:0;border-
 .msg .tlabel{margin-left:6px;font-size:13px;color:var(--muted)}
 .msg.pmsg{width:100%;max-width:640px}.pcard{white-space:normal;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}.pcard .ghead h2{font-size:16px}
 ul.lifts{margin:8px 0 0;padding-left:20px}ul.lifts li{padding:3px 0}
+.ghead span.pill.main{font-size:12px;font-weight:650;color:var(--accent);border:1px solid var(--accent);padding:1px 9px;border-radius:999px}form.mainpick{margin:10px 0 0}
 form.psave{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:14px}form.psave button{height:44px;padding:0 18px}
 label.pdate{display:flex;flex-direction:column;gap:4px;flex:1 1 130px;min-width:0;max-width:220px;margin:0;overflow:hidden;font-size:13px;font-weight:400;color:var(--muted)}label.pdate input{box-sizing:border-box;width:100%;min-width:0;height:44px;margin:0;font:inherit;font-size:16px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);color-scheme:light dark}label.pdate input{-webkit-appearance:none;appearance:none;display:block;max-width:100%;text-align:left}label.pdate input{line-height:42px}label.pdate input::-webkit-date-and-time-value{text-align:left;margin:0;line-height:42px;min-height:42px;display:flex;align-items:center}label.pdate input::-webkit-datetime-edit{padding:0}
 .pbtns{display:flex;gap:8px}p.pq{margin:12px 0 0;font-size:14px;color:var(--muted)}p.pq+form.psave{margin-top:8px}p.phint{font-size:12px;color:var(--muted);margin:8px 0 0}
@@ -184,7 +191,42 @@ button.danger{background:transparent;color:var(--err);border:1px solid var(--lin
 button.act{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;background:transparent;color:var(--ink);text-align:left;padding:14px 16px;border-radius:0;font-weight:400}
 button.act:hover{background:color-mix(in srgb,var(--ink) 5%,transparent)}button.act b{display:block;font-weight:650}button.act.danger b{color:var(--err)}button.act.danger{border:0}
 button.act small{display:block;font-size:13px;color:var(--muted);margin-top:2px}button.act i{font-style:normal;font-size:22px;line-height:1;color:var(--muted)}
-</style><link rel="stylesheet" href="/portfolio/watts-next/demo.css?v=a84c9fb667"><script>window.DEMO={"base":"/portfolio/watts-next","home":"/portfolio","replies":null,"photo":null}</script><script src="/portfolio/watts-next/demo.js?v=c2d103196b"></script></head><body><div class="demo-bar"><span><b>Demo</b> with made-up sample data. Changes aren't saved.</span><a href="/portfolio">← Portfolio</a></div>
+
+.note.sm{font-size:12.5px}
+.rhead .more{margin-left:auto;align-self:flex-start;text-decoration:none;color:var(--accent);font-weight:650;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+@media (min-width:760px){.tiles{grid-template-columns:repeat(3,1fr)}}
+a.tile{display:flex;flex-direction:column;text-decoration:none;background:var(--soft);border-radius:12px;padding:9px 11px;line-height:1.25;min-width:0}
+a.tile:hover{outline:1px solid var(--accent)}
+a.tile .tk{font-size:12px;color:var(--muted)}a.tile b{font-size:18px}a.tile em{font-size:12px;color:var(--muted);font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rsrc{margin:10px 0 0}
+.rsrcform{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:12px 0 0}.rsrcform .note{margin:0}
+.dgrid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+@media (min-width:760px){.dgrid{grid-template-columns:1fr 1fr}}
+.ds{padding:14px;scroll-margin-top:70px}.ds h3{font-size:15px;margin:0}.ds h4{font-size:13px;color:var(--muted);margin:12px 0 4px;font-weight:600}
+.ds:target{border-color:var(--accent)}
+.dh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}.kv{font-size:13px;color:var(--muted)}.kv b{color:var(--ink)}
+.gpos{color:var(--accent)}
+svg.ch{width:100%;height:auto;display:block}
+.ax{font-size:10.5px;fill:var(--muted)}.gl{stroke:var(--line);stroke-dasharray:3 4}
+.sleepband{fill:color-mix(in srgb,var(--z2) 12%,transparent)}.actband{fill:color-mix(in srgb,var(--z5) 16%,transparent)}
+.bbarea{fill:color-mix(in srgb,var(--z2) 22%,transparent)}.bbline{fill:none;stroke:var(--z2);stroke-width:2.5;stroke-linejoin:round}
+.okband{fill:color-mix(in srgb,var(--z3) 14%,transparent)}
+.avgline{fill:none;stroke:var(--muted);stroke-width:2;stroke-dasharray:5 4}.dot{fill:var(--z3)}.dot.now{fill:var(--accent);stroke:var(--card);stroke-width:2}
+.loadline{fill:none;stroke:var(--z5);stroke-width:2.5;stroke-linejoin:round}
+.rollline{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round}
+.stagebar{display:flex;height:16px;border-radius:6px;overflow:hidden;gap:2px}.stagebar.mini{height:10px;margin-top:8px}
+.s-deep,.f-deep{background:#2f4fb5;fill:#2f4fb5}.s-light,.f-light{background:#6d9cf0;fill:#6d9cf0}.s-rem,.f-rem{background:#b07be6;fill:#b07be6}.s-awake,.f-awake{background:#e88aa8;fill:#e88aa8}
+.stagekey{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font-size:13px}.stagekey i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.stagekey em{color:var(--muted);font-style:normal}
+.focus .frow{display:grid;grid-template-columns:96px 1fr 40px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.focus .frow b{text-align:right}
+.ftrack{position:relative;height:12px;background:var(--soft);border-radius:6px;overflow:hidden}.ftrack i{position:absolute;top:0;bottom:0;left:0;border-radius:6px}.fopt{background:color-mix(in srgb,var(--z3) 30%,transparent)}.fval{opacity:.85;height:6px;top:3px!important}
+.gstats{display:grid;grid-template-columns:1fr 1fr;gap:8px}.gstats div{background:var(--soft);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;min-width:0}.gstats span{font-size:12px;color:var(--muted)}.gstats b{font-size:17px}.gstats em{font-size:12px;color:var(--muted);font-style:normal}
+svg.spark{width:100%;height:30px;display:block;margin-top:4px}.sparkline{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke}.bbs{stroke:var(--z2)}.lds{stroke:var(--z5)}.sts{stroke:var(--ink)}
+.te{margin:8px 0 4px;max-width:520px}.terow{display:grid;grid-template-columns:78px 1fr 30px 112px;gap:8px;align-items:center;font-size:13px;margin:3px 0}.terow span{color:var(--muted)}.terow b{text-align:right}.terow em{font-style:normal;color:var(--muted);font-size:12.5px}
+.tebar{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;display:block}.tebar i{display:block;height:100%;border-radius:4px}.tebar.ae i{background:var(--z3)}.tebar.an i{background:var(--z5)}
+@media (max-width:420px){.terow{grid-template-columns:72px 1fr 28px}.terow em{display:none}}
+.throffer,.thrdone{margin-top:12px}.throffer h3{margin:0 0 8px;font-size:16px}.throffer ul{list-style:none;margin:0 0 6px;padding:0}.throffer li{display:grid;grid-template-columns:56px 1fr;gap:0 10px;padding:6px 0;border-top:1px solid var(--line)}.throffer li:first-child{border-top:0}.throffer li small{grid-column:2;margin:0}.throffer s{color:var(--muted)}.throffer .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.note.bad{color:var(--err)}
+</style><link rel="stylesheet" href="/portfolio/watts-next/demo.css?v=a84c9fb667"><script>window.DEMO={"base":"/portfolio/watts-next","home":"/portfolio","replies":null,"drafts":null,"photo":null}</script><script src="/portfolio/watts-next/demo.js?v=1f6180be97"></script></head><body><div class="demo-bar"><span><b>Demo</b> with made-up sample data. Changes aren't saved.</span><a href="/portfolio">← Portfolio</a></div>
 <header class="top"><div class="bar-in"><a class="brand" href="/portfolio/watts-next/"><i></i>Watts Next</a><nav><a href="/portfolio/watts-next/">Today</a><a href="/portfolio/watts-next/plan/">Plan</a><a href="/portfolio/watts-next/workouts/" class="on" aria-current="page">Workouts</a><a href="/portfolio/watts-next/progress/">Progress</a><a href="/portfolio/watts-next/coach/">Coach</a></nav></div></header>
 <main><a class="back" href="/portfolio/watts-next/workouts/q-c-sweetspot/">← Sweet spot</a>
 <div class="card"><div class="ghead"><h2>Sweet spot climb ladder</h2><span>1 h 03 · 36 min of work</span></div>
@@ -192,10 +234,10 @@ button.act small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
 <div class="stats"><div><b>1 h 03</b><span>Duration</span></div><div><b>68</b><span>Target TSS</span></div><div><b>0.81</b><span>Intensity</span></div><div><b>3/10</b><span>Level</span></div></div>
 <p class="note" style="font-size:15px;color:var(--ink)">Each block steps up from 85% to 95% over 12 minutes, like a climb that keeps getting steeper.</p>
 <ul class="steps"><li><i class="bar" style="background:linear-gradient(var(--z2),var(--z1))"></i><div><b>Warm-up</b><span>8 min · 45 → 75%</span></div><em>113 → 188 W</em></li><li class="rep"><div class="repn"><b>3×</b><span>Repeat 3 times · 48 min</span></div><ul class="steps"><li><i class="bar" style="background:var(--z3)"></i><div><b>Step 1</b><span>4 min · 85%</span></div><em>213 W</em></li><li><i class="bar" style="background:var(--z3)"></i><div><b>Step 2</b><span>4 min · 90%</span></div><em>225 W</em></li><li><i class="bar" style="background:var(--z4)"></i><div><b>Step 3</b><span>4 min · 95%</span></div><em>238 W</em></li><li><i class="bar" style="background:var(--z1)"></i><div><b>Easy</b><span>4 min · 55%</span></div><em>138 W</em></li></ul></li><li><i class="bar" style="background:linear-gradient(var(--z2),var(--z1))"></i><div><b>Cool-down</b><span>7 min · 60 → 40%</span></div><em>150 → 100 W</em></li></ul></div>
-<h2>Put on my plan</h2><form class="card row" method="post" action="/portfolio/watts-next/plan/put"><input type="hidden" name="action" value="set"><input type="hidden" name="workout" value="ss-ladder"><div class="grow"><label for="pd">Day</label><input id="pd" type="date" name="date" value="2026-11-25" min="2026-11-25" max="2027-03-13" required></div><button type="submit">Use this workout</button></form>
+<h2>Put on my plan</h2><form class="card row" method="post" action="/portfolio/watts-next/plan/put"><input type="hidden" name="action" value="set"><input type="hidden" name="workout" value="ss-ladder"><div class="grow"><label for="pd">Day</label><input id="pd" type="date" name="date" value="2026-12-02" min="2026-12-02" max="2027-03-20" required></div><button type="submit">Use this workout</button></form>
 <p class="note">Replaces that day's ride in your plan (or adds one on a rest day) and updates your calendar.</p>
 <h2>Or just add it to your calendar</h2>
-<form class="card row" method="post" action="/portfolio/watts-next/workouts/ss-ladder/send"><div class="grow"><label for="d">Date</label><input id="d" type="date" name="date" value="2026-11-25" min="2026-11-24" required></div><button type="submit">Send to Intervals.icu</button></form>
+<form class="card row" method="post" action="/portfolio/watts-next/workouts/ss-ladder/send"><div class="grow"><label for="d">Date</label><input id="d" type="date" name="date" value="2026-12-02" min="2026-12-01" required></div><button type="submit">Send to Intervals.icu</button></form>
 <p class="note">It syncs on from Intervals.icu to Zwift, Garmin or Wahoo if you connected them there. Sending it again for the same day replaces it.</p></main><script>(function(){
 document.addEventListener('submit',function(e){var f=e.target;if(!f||!f.dataset||!f.dataset.busy)return;
 if(f.dataset.sent){e.preventDefault();return;}f.dataset.sent='1';
