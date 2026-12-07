@@ -15,22 +15,25 @@ type Project = {
 const projects: Project[] = [
   {
     slug: "watts-next",
-    title: "Watts Next: a personal AI cycling coach",
+    title: "Watts Next: a personal AI cycling and running coach",
     lede:
       "An adaptive training plan that lives on top of Intervals.icu. It plans the weeks, checks how recovered you are " +
-      "each morning and changes the day's ride to match.",
+      "each morning and changes the day's workout to match. Riders sign in with their own Intervals.icu account.",
     previewUrl: "naidzinavicius.dev/portfolio/watts-next",
     highlights: [
-      "Builds a periodised plan (base, build, peak, taper) toward a goal event or FTP target, around the rider's own strength-training days.",
-      "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu and Garmin, then eases, swaps or keeps today's ride.",
-      "Scores each finished ride against the planned workout from its power stream, and keeps the Intervals.icu calendar in sync.",
-      "An AI coach (Gemini, with Cloudflare Workers AI as backup) explains the plan and can move, skip or build rides through checked tools.",
-      "A library of about 190 structured workouts with zone-coloured power graphs.",
+      "Builds a periodised plan (base, build, peak, taper) toward a goal event or FTP target, around the rider's own strength-training days. Cycling or running: run plans for 5K to marathon, with pace or heart-rate targets.",
+      "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu, plus Body Battery, stress and training effect from each rider's own Garmin key, then eases, swaps or keeps today's session.",
+      "Scores each finished ride against the planned workout from its power stream, and keeps the Intervals.icu calendar in sync. Gym, physio and unplanned runs get their own cards with heart-rate graphs, and the rider picks which one was the strength session.",
+      "An AI coach answers questions and moves, skips or builds rides and runs through checked tools: it can shift the recovery week, or turn a whiteboard photo into a workout, always as a preview the rider saves.",
+      "Open to other riders: sign in with Intervals.icu, the owner approves each rider, and every rider's data is kept apart and their Garmin key encrypted.",
+      "Runs entirely on free tiers: a chain of free AI models (Gemma 4 and Llama 4 Scout on Workers AI, then Gemini) takes over when one is slow or busy, with a bar showing the day's Workers AI allowance.",
+      "A library of about 210 structured rides and 110 runs, with zone-coloured graphs.",
     ],
-    stack: ["Cloudflare Workers", "Workers KV", "Intervals.icu API", "Garmin", "Gemini", "Workers AI", "Vanilla JS"],
+    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Intervals.icu API + OAuth", "Garmin", "Gemini", "Vanilla JS"],
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
-      "Workouts, Progress and Coach; buttons show what they would do, and the Coach answers its suggested questions.",
+      "Workouts, Progress, Readiness and Coach; buttons show what they would do, and the Coach answers its suggested " +
+      "questions, builds a sample run and turns any photo into a sample workout.",
     repo: { name: "Naidze/intervals-icu-mcp", url: "https://github.com/Naidze/intervals-icu-mcp" },
   },
   {
