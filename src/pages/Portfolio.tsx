@@ -22,14 +22,14 @@ const projects: Project[] = [
     previewUrl: "naidzinavicius.dev/portfolio/watts-next",
     highlights: [
       "Builds a periodised plan (base, build, peak, taper) toward a goal event or FTP target, around the rider's own strength-training days. Cycling or running: run plans for 5K to marathon, with pace or heart-rate targets.",
-      "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu, plus Body Battery, stress and training effect from each rider's own Garmin key, then eases, swaps or keeps today's session.",
-      "Scores each finished ride against the planned workout from its power stream, and keeps the Intervals.icu calendar in sync. Gym, physio and unplanned runs get their own cards with heart-rate graphs, and the rider picks which one was the strength session.",
+      "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu, plus Body Battery, stress and training effect from each rider's own Garmin key, then eases, swaps or keeps today's session. A morning check-in can put an eased ride back, or offer a longer one on a great day.",
+      "Scores each finished ride against the planned workout from its power stream, fairly for efforts cut short, and draws the ride over the plan with skipped parts dimmed. Keeps the Intervals.icu calendar in sync. Gym, physio and unplanned runs get their own cards with heart-rate graphs, and the rider picks which one was the strength session. Any session can be shared as an Instagram Story sticker.",
       "An AI coach answers questions and moves, skips or builds rides and runs through checked tools: it can shift the recovery week, or turn a whiteboard photo into a workout, always as a preview the rider saves.",
       "Open to other riders: sign in with Intervals.icu, the owner approves each rider, and every rider's data is kept apart and their Garmin key encrypted.",
       "Runs entirely on free tiers: a chain of free AI models (Gemma 4 and Llama 4 Scout on Workers AI, then Gemini) takes over when one is slow or busy, with a bar showing the day's Workers AI allowance.",
       "A library of about 210 structured rides and 110 runs, with zone-coloured graphs.",
     ],
-    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Intervals.icu API + OAuth", "Garmin", "Gemini", "Vanilla JS"],
+    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Intervals.icu API + OAuth", "Garmin", "Gemini", "TypeScript", "Hono JSX", "Tailwind CSS"],
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
       "Workouts, Progress, Readiness and Coach; buttons show what they would do, and the Coach answers its suggested " +
