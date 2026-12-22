@@ -41,7 +41,7 @@ const projects: Project[] = [
     stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Web Push", "Intervals.icu API + OAuth", "Garmin", "Claude API", "Gemini", "TypeScript", "Hono JSX", "Tailwind CSS"],
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
-      "Workouts, Progress, Readiness, Athlete profile, About you and Coach, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
+      "Workouts, Progress, Readiness, Athlete profile, About you, Coach and Settings, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
       "questions, builds a sample run and turns any photo into a sample workout.",
     repo: { name: "Naidze/intervals-icu-mcp", url: "https://github.com/Naidze/intervals-icu-mcp" },
   },
