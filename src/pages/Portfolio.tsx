@@ -24,20 +24,23 @@ const projects: Project[] = [
       "Builds a periodised plan (base, build, peak, taper) toward a goal event or FTP target, around the rider's own strength-training days. Cycling or running: run plans for 5K to marathon, with pace or heart-rate targets.",
       "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu, plus Body Battery, stress and training effect from each rider's own Garmin key, then eases, swaps or keeps today's session. A morning check-in can put an eased ride back, or offer a longer one on a great day.",
       "Works without a plan too: pick your sports, days and share of runs, and get one suggested ride or run a day, based on readiness and the last two weeks. Setup is filled in from the last 90 days of training.",
-      "Race day in view: a countdown with the phase, taper start and expected fitness and form on the day, plus how many carbs to take on long or hard workouts.",
-      "Scores each finished ride against the planned workout from its power stream, fairly for efforts cut short, and draws the ride over the plan with skipped parts dimmed. Keeps the Intervals.icu calendar in sync. Gym, physio and unplanned runs get their own cards with heart-rate graphs, and the rider picks which one was the strength session. Any session can be shared as an Instagram Story sticker.",
+      "Today follows the day: recovery and a check-in in the morning, the workout as one big graph before the ride with how many carbs to take, and the result after it.",
+      "A season simulator answers what if: take time off, skip a week, add a ride or change the hours, and see race-day fitness and form move before applying it, with undo.",
+      "Finds the rider's strengths and weak spots from sprint to one hour, and can turn a key ride a month into training for the weak one.",
+      "Scores each finished ride against the planned workout from its power stream, fairly for efforts cut short, then debriefs it: the moments that mattered pinned on the graph, rep by rep, next to the last ride like it. Keeps the Intervals.icu calendar in sync. Gym, physio and unplanned runs get their own cards with heart-rate graphs, and the rider picks which one was the strength session. Any session can be shared as an Instagram Story sticker, and the whole year as a set of cards.",
       "An AI coach answers questions and moves, skips or builds rides and runs through checked tools: it can shift the recovery week, or turn a whiteboard photo into a workout, always as a preview the rider saves.",
       "The coach remembers: injuries, work, likes and gear it hears about in chat go on an About you page, drawn as a 3D map you can turn and tap, and it reads them before every answer.",
+      "Notifications on the phone when the workout changes, a new best is set or the week's review is ready, sent by the Worker itself with Web Push.",
       "Progress shows fitness and form, training status (VO2max, FTP, threshold heart rate), weekly load, and weight with its trend, W/kg and body fat.",
       "Open to other riders: sign in with Intervals.icu, the owner approves each rider, and every rider's data is kept apart and their Garmin key encrypted.",
       "Runs on free tiers: a chain of free AI models (Gemma 4 and Llama 4 Scout on Workers AI, then Gemini) takes over when one is slow or busy. Riders who want a sharper coach can add their own Anthropic key for Claude Haiku 5.5 and see what it costs them each month.",
       "A library of about 270 structured rides and 150 runs, with zone-coloured graphs, as a list or a grid.",
       "Made for the phone: a floating tab bar that shrinks as you scroll, with tabs each rider can choose, and a side menu on desktop.",
     ],
-    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Intervals.icu API + OAuth", "Garmin", "Claude API", "Gemini", "TypeScript", "Hono JSX", "Tailwind CSS"],
+    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Web Push", "Intervals.icu API + OAuth", "Garmin", "Claude API", "Gemini", "TypeScript", "Hono JSX", "Tailwind CSS"],
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
-      "Workouts, Progress, Readiness, About you and Coach, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
+      "Workouts, Progress, Readiness, About you and Coach, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
       "questions, builds a sample run and turns any photo into a sample workout.",
     repo: { name: "Naidze/intervals-icu-mcp", url: "https://github.com/Naidze/intervals-icu-mcp" },
   },
