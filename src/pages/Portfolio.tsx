@@ -26,7 +26,7 @@ const projects: Project[] = [
       "Works without a plan too: pick your sports, days and share of runs, and get one suggested ride or run a day, based on readiness and the last two weeks. Setup is filled in from the last 90 days of training.",
       "Today follows the day: recovery and a check-in in the morning, the workout as one big graph before the ride with how many carbs to take, and the result after it.",
       "A season simulator answers what if: take time off, skip a week, add a ride or change the hours, and see race-day fitness and form move before applying it, with undo.",
-      "Finds the rider's strengths and weak spots from sprint to one hour, and can turn a key ride a month into training for the weak one.",
+      "An athlete profile for cycling and running: strengths and weak spots from best power or best pace, estimated race times for runners, and a key ride a month that can train the weak spot.",
       "Scores each finished ride against the planned workout from its power stream, fairly for efforts cut short, then debriefs it: the moments that mattered pinned on the graph, rep by rep, time in power and heart-rate zones, next to the last ride like it. Keeps the Intervals.icu calendar in sync. Gym, physio and unplanned runs get their own cards with heart-rate graphs, runs with a pace line too, and the rider picks which one was the strength session. Any session can be shared as an Instagram Story sticker, and the whole year as a set of cards.",
       "An AI coach answers questions and moves, skips or builds rides and runs through checked tools: it can shift the recovery week, or turn a whiteboard photo into a workout, always as a preview the rider saves.",
       "The coach remembers: injuries, work, likes and gear it hears about in chat go on an About you page, drawn as a 3D map you can turn and tap, and it reads them before every answer.",
@@ -41,7 +41,7 @@ const projects: Project[] = [
     stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Web Push", "Intervals.icu API + OAuth", "Garmin", "Claude API", "Gemini", "TypeScript", "Hono JSX", "Tailwind CSS"],
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
-      "Workouts, Progress, Readiness, About you and Coach, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
+      "Workouts, Progress, Readiness, Athlete profile, About you and Coach, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
       "questions, builds a sample run and turns any photo into a sample workout.",
     repo: { name: "Naidze/intervals-icu-mcp", url: "https://github.com/Naidze/intervals-icu-mcp" },
   },
