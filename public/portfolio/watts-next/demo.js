@@ -5,6 +5,7 @@
 (function () {
   var D = window.DEMO || {};
   var NOTES = [
+    [/\/profile$/, "In the real app this puts rides for your weak spot in the plan, about one key ride a month, and you can take them out again."],
     [/\/about-you$/, "In the real app this updates what the coach knows about you, which it reads before every answer and note."],
     [/\/suggest\/setup$/, "In the real app this saves your sports, days and level, and picks today's workout from them."],
     [/\/suggest$/, "In the real app this sends today's workout to your Intervals.icu calendar or picks another one."],
@@ -14,6 +15,7 @@
     [/\/rpe$/, "Thanks! In the real app your effort rating tunes the next hard session."],
     [/\/refresh$/, "In the real app this pulls the latest sleep and HRV from Intervals.icu and Garmin, then re-plans today."],
     [/\/day\/|\/plan\/put$/, "In the real app this moves, swaps or skips the ride and updates your Intervals.icu calendar."],
+    [/\/plan\/whatif$/, "In the real app this fits your plan around the change and updates your Intervals.icu calendar, and you can undo it."],
     [/\/plan\/(week|thisweek)$/, "In the real app this re-plans the rest of your plan around the new week."],
     [/\/plan$/, "In the real app this builds a new periodised plan for your goal and sends it to Intervals.icu."],
     [/\/send$/, "In the real app this puts the workout on your Intervals.icu calendar, which syncs to Zwift or Garmin."],
@@ -42,6 +44,25 @@
     e.preventDefault();
     e.stopImmediatePropagation();
     toast(noteFor(f.getAttribute("action") || location.pathname));
+  }, true);
+  // Today's tabs: the ride is still to come on the main Today, so "After" opens the same day at 19:30 (evening/), and
+  // the other tabs there go back.
+  document.addEventListener("change", function (e) {
+    var v = e.target.name === "moment" && e.target.value;
+    if (!v || D.daily || (v === "after") === !!D.evening) return;
+    e.stopImmediatePropagation();
+    document.getElementById(D.evening ? "v-after" : "v-morning").checked = true;
+    location.href = v === "after" ? D.main + "/evening/" : D.main + "/" + (v === "before" ? "#before" : "");
+  }, true);
+  document.addEventListener("DOMContentLoaded", function () {
+    var b = location.hash === "#before" && document.getElementById("v-before");
+    if (b) b.checked = true;
+  });
+  // Season simulator: each chip has its page here, but other dates and hours are worked out by the real app.
+  document.addEventListener("change", function (e) {
+    if (!e.target.form || e.target.form.id !== "simf") return;
+    e.stopImmediatePropagation();
+    toast("In the real app this works out race day again for the dates or hours you pick.");
   }, true);
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[data-demo-off]");
