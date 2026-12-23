@@ -36,12 +36,12 @@ const projects: Project[] = [
       "Thirteen kinds of phone notification, each with its own switch: morning readiness, a reminder at the hour you pick, your score minutes after a ride, a missed workout and where it still fits, milestones and more. What belongs together goes in one message, sent by the Worker itself with Web Push.",
       "Progress shows fitness and form, training status (VO2max, FTP, threshold heart rate), weekly load, and weight with its trend, W/kg and body fat.",
       "Open to other riders: sign in with Intervals.icu, the owner approves each rider, and every rider's data is kept apart and their Garmin key encrypted.",
-      "Runs on free tiers: a chain of free AI models (Gemma 4 and Llama 4 Scout on Workers AI, then Gemini) takes over when one is slow or busy. Riders who want a sharper coach can add their own Anthropic key for Claude Haiku 5.5 and see what it costs them each month.",
+      "Runs on free tiers: two free AI models on Workers AI, Gemma 4 and Llama 4 Scout, take over from each other when one is slow or busy. Riders who want a sharper coach can add their own Anthropic key for Claude Haiku 5.5 and see what it costs them each month.",
       "A library of about 270 structured rides and 150 runs, with zone-coloured graphs, as a list or a grid.",
       "Heart-rate zones to the rider's taste: a 3, 5 or 7 zone model, or synced from Garmin with one tap, with every limit editable and saved to Intervals.icu too.",
       "Made for the phone: pages open at once from copies the service worker keeps, a floating tab bar shrinks as you scroll, with tabs each rider can choose, and a side menu on desktop.",
     ],
-    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Web Push", "three.js", "Intervals.icu API + OAuth", "Garmin", "Claude API", "Gemini", "TypeScript", "Hono JSX", "Tailwind CSS"],
+    stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Web Push", "three.js", "Intervals.icu API + OAuth", "Garmin", "Claude API", "TypeScript", "Hono JSX", "Tailwind CSS"],
     note:
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
       "Workouts, Progress, Readiness, Athlete profile, About you, Coach and Settings, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
