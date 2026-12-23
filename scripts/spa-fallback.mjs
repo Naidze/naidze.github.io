@@ -9,7 +9,7 @@ const ROUTES = {
   portfolio: {
     title: `Portfolio · ${NAME}`,
     description: "Watts Next, a personal AI cycling and running coach, and Fantasy Hoops, a daily NBA fantasy game. Both with a demo to click around.",
-    image: "/watts-next/link-preview.jpg", // served by the Watts Next app
+    image: "https://watts-next.cc/watts-next/link-preview.jpg", // served by the Watts Next app
   },
   about: { title: `About · ${NAME}`, description: `About ${NAME}` },
 };
@@ -19,7 +19,7 @@ const page = readFileSync("dist/index.html", "utf8");
 copyFileSync("dist/index.html", "dist/404.html");
 for (const [route, { title, description, image }] of Object.entries(ROUTES)) {
   const og = [["og:type", "website"], ["og:title", title], ["og:description", description], ["og:url", `${SITE}/${route}`]];
-  if (image) og.push(["og:image", SITE + image], ["og:image:width", "1200"], ["og:image:height", "630"]);
+  if (image) og.push(["og:image", image], ["og:image:width", "1200"], ["og:image:height", "630"]);
   const tags = og.map(([p, c]) => `<meta property="${p}" content="${attr(c)}" />`);
   if (image) tags.push('<meta name="twitter:card" content="summary_large_image" />');
   const html = page
