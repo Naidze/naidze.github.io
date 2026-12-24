@@ -65,7 +65,7 @@ var u=new URL(a.href,location.href);if(u.origin!==location.origin||u.pathname===
 var k=shape(u.pathname.slice(B.length)||'/');if(!k)return;var o=pre.h===a.href?pre:{};pre={};if(o.ok){undo();return;}e.preventDefault();to=u.href;var h=u.href;
 if(o.ok===false)return open(false);(o.p||kept(u)).then(open);function open(ok){if(to!==h)return;var go=function(){if(!go)return;go=null;if(to===h)location.href=h;};if(ok)return go();
 show(k);requestAnimationFrame(function(){setTimeout(function(){go&&go();},0);});setTimeout(function(){go&&go();},120);setTimeout(function(){if(to===h)undo();},25000);}});
-addEventListener('pageshow',function(e){if(e.persisted)undo();});})();</script><script>window.WN_BODY="man"</script><script src="/portfolio/watts-next/figure.js?v=751d98de58" defer=""></script><script>window.wnHover=function(){document.querySelectorAll('.hov').forEach(function(w){if(w.dataset.on)return;w.dataset.on='1';
+addEventListener('pageshow',function(e){if(e.persisted)undo();});})();</script><script>window.WN_BODY="man"</script><script src="/portfolio/watts-next/figure.js?v=f01de70c00" defer=""></script><script>window.wnHover=function(){document.querySelectorAll('.hov').forEach(function(w){if(w.dataset.on)return;w.dataset.on='1';
 var pts=JSON.parse(w.dataset.pts||'[]'),line=w.querySelector('.hov-line'),tip=w.querySelector('.hov-tip'),svg=w.querySelector('svg,.plot');if(!pts.length||!svg)return;
 function show(e){var b=svg.getBoundingClientRect(),f=(e.clientX-b.left)/b.width,best=0;
 for(var i=1;i<pts.length;i++)if(Math.abs(pts[i].x-f)<Math.abs(pts[best].x-f))best=i;
