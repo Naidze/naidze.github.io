@@ -22,7 +22,7 @@ const projects: Project[] = [
     previewUrl: "naidzinavicius.dev/portfolio/watts-next",
     highlights: [
       "Builds a periodised plan (base, build, peak, taper) toward a goal event or FTP target, around the rider's own strength-training days. Cycling or running: run plans for 5K to marathon, with pace or heart-rate targets.",
-      "No power meter needed: rides can go by heart rate, on the calendar and in the score. With power only on an indoor trainer, one tap switches a ride between watts inside and heart rate outside.",
+      "No power meter needed: rides can go by heart rate, on the calendar and in the score. With power only on an indoor trainer, one tap switches a ride between watts inside and heart rate outside. Any single ride can go by heart rate too.",
       "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu, plus Body Battery, stress and training effect from each rider's own Garmin key, then eases, swaps or keeps today's session. A morning check-in can put an eased ride back, or offer a longer one on a great day.",
       "Works without a plan too: pick your sports, days and share of runs, and get one suggested ride or run a day, based on readiness and the last two weeks. Setup is filled in from the last 90 days of training.",
       "Today follows the day: recovery and a check-in in the morning, the workout as one big graph before the ride with how many carbs to take, and the result after it.",
