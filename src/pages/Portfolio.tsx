@@ -50,7 +50,7 @@ const projects: Project[] = [
       "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
       "Workouts, Progress, Readiness, Athlete profile, About you, Coach and Settings, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
       "questions, builds a sample run and turns a photo into a sample ride, then a strength session. For strength, open Workouts, pick Strength, and turn the athlete or press Start.",
-    repo: { name: "Naidze/intervals-icu-mcp", url: "https://github.com/Naidze/intervals-icu-mcp" },
+    repo: { name: "Naidze/watts-next", url: "https://github.com/Naidze/watts-next" },
   },
   {
     slug: "fantasy-hoops",

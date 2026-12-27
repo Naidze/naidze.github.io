@@ -31,7 +31,7 @@ A GitHub Pages site built with React, TypeScript, and Vite.
 ## Portfolio
 
 - `/portfolio` is `src/pages/Portfolio.tsx`.
-- `/portfolio/watts-next/` is a static demo of Watts Next, the cycling coach, generated from the intervals-icu-mcp repo
+- `/portfolio/watts-next/` is a static demo of Watts Next, the cycling coach, generated from the watts-next repo
   with `npm run demo -- ../naidze.github.io/public/portfolio/watts-next /portfolio/watts-next`. Don't edit those
   files by hand; regenerate them.
 - `/portfolio/fantasy-hoops/` is the original 2021 React client of
