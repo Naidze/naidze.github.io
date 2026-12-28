@@ -6,7 +6,12 @@ var u=new URL(location.href);v?u.searchParams.set("q",v):u.searchParams.delete("
 document.querySelectorAll("a[data-chip]").forEach(function(a){var h=new URL(a.href);v?h.searchParams.set("q",v):h.searchParams.delete("q");a.href=h.pathname+h.search})}
 i.addEventListener("input",function(){clearTimeout(t);t=setTimeout(run,200)});
 f.addEventListener("submit",function(ev){ev.preventDefault();clearTimeout(t);run();i.blur()});
-x.addEventListener("click",function(){i.value="";run();i.focus()})})();(function(){var g=document.getElementById("wkgrid"),bs=[].slice.call(document.querySelectorAll(".wkview button"));if(!g)return;
+x.addEventListener("click",function(){i.value="";run();i.focus()})})();(function(){var K="wn-libplace",c=document.getElementById("wkcats"),g=document.getElementById("wkgrid");
+function stuckAt(){c.style.position="static";var y=c.getBoundingClientRect().top+scrollY;c.style.position="";return Math.ceil(y-parseFloat(getComputedStyle(c).top))}
+try{var was=JSON.parse(sessionStorage.getItem(K));sessionStorage.removeItem(K);if(was&&Date.now()-was.t<20000){var at=stuckAt(),y=was.stuck?at:Math.min(was.y,at),
+room=y+innerHeight-g.getBoundingClientRect().bottom-scrollY;if(y>0){if(room>0)g.style.paddingBottom=Math.ceil(room)+"px";scrollTo({top:y,behavior:"instant"})}}}catch(e){}
+document.querySelectorAll("a[data-chip]").forEach(function(a){a.addEventListener("click",function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+try{sessionStorage.setItem(K,JSON.stringify({t:Date.now(),y:scrollY,stuck:scrollY>=stuckAt()}))}catch(e){}})})})();(function(){var g=document.getElementById("wkgrid"),bs=[].slice.call(document.querySelectorAll(".wkview button"));if(!g)return;
 function set(v){g.setAttribute("data-view",v);bs.forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-view")===v?"true":"false")})}
 set(g.getAttribute("data-view"));bs.forEach(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-view");set(v);try{localStorage.setItem("wn-libview",v)}catch(e){}})})})();(function(){document.querySelectorAll("details.wklen").forEach(function(m){document.addEventListener("click",function(e){if(m.open&&!m.contains(e.target))m.open=false});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})})();(function(){var a=document.querySelector("#wkcats [aria-current]"),n=a&&a!==a.parentNode.firstElementChild?a.textContent:"All sessions";
 function note(){try{sessionStorage.setItem("wn-list:"+"/portfolio/watts-next"+":mobility-sessions",JSON.stringify({u:location.pathname+location.search,n:n}))}catch(e){}}
