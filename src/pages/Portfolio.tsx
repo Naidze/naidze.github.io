@@ -27,6 +27,7 @@ const projects: Project[] = [
       "New to all this? Setup asks if the rider knows their FTP and zones. If not, the first workouts go by feel, a short test finds the numbers and one tap sets the zones, then a zone check asks if they feel right. Sixteen short lessons, for cycling or running, explain the words on the way and what HRV, resting heart rate, sleep debt and readiness really mean, each with something to try, such as sliders and charts to tap, and three quick questions. After them comes practice: read your own last ride, choose the workout for a situation, build a week and guess the zone.",
       "A setup guide walks new riders through it all: connecting Garmin, Wahoo, MyWhoosh, Zwift and other devices step by step, their numbers, the two optional keys and the phone app, with a tick on what's done. Settings then lists the connected devices and apps, what each one sends and gets, and when it last did.",
       "Adapts every morning: reads HRV, resting heart rate, sleep and form from Intervals.icu, plus Body Battery, sleep stages and stress straight from Garmin for riders who sign in there, then eases, swaps or keeps today's session. A morning check-in can put an eased ride back, or offer a longer one on a great day. Rather not ride? One tap swaps the day for a run, strength or mobility, and one more brings the ride back.",
+      "A calendar of every workout ahead: the plan's and the ones added from the library or other apps, which can be moved, changed or deleted in place.",
       "Works without a plan too: pick your sports, days and share of runs, and get one suggested ride or run a day, based on readiness and the last two weeks. Setup is filled in from the last 90 days of training.",
       "Today follows the day: recovery and a check-in in the morning, the workout as one big graph before the ride with how many carbs to take, and the result after it.",
       "A season simulator answers what if: take time off, skip a week, add a ride or change the hours, and see race-day fitness and form move before applying it, with undo.",
@@ -47,7 +48,7 @@ const projects: Project[] = [
     ],
     stack: ["Cloudflare Workers", "Workers KV", "Workers AI", "Web Push", "three.js", "Intervals.icu API + OAuth", "Garmin", "Claude API", "TypeScript", "Hono JSX", "Tailwind CSS"],
     note:
-      "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, " +
+      "The demo is the real app's pages, rendered with a made-up rider and sample data. Click around Today, Plan, Calendar, " +
       "Workouts, Progress, Readiness, Athlete profile, About you, Coach and Settings, open the After tab on Today to see a finished ride, or switch to the version without a plan at the top; buttons show what they would do, and the Coach answers its suggested " +
       "questions, builds a sample run and turns a photo into a sample ride, then a strength session. For strength, open Workouts, pick Strength, and turn the athlete or press Start.",
     repo: { name: "Naidze/watts-next", url: "https://github.com/Naidze/watts-next" },
